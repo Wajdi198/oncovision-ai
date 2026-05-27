@@ -14,6 +14,26 @@ OncoVision AI permet aux patients de :
 
 Chaque patient recoit un identifiant unique. Toutes les donnees sont stockees de maniere securisee dans une base de donnees.
 
+## Apercu de l application
+
+### Page d accueil
+![Landing Page](screenshots/landing.png)
+
+### Inscription
+![Inscription](screenshots/signup.png)
+
+### Connexion
+![Connexion](screenshots/login.png)
+
+### Tableau de bord
+![Dashboard](screenshots/dashboard.png)
+
+### Analyse d une image
+![Analyse](screenshots/scan.png)
+
+### Resultat de la prediction
+![Resultat](screenshots/result.png)
+
 ## Technologies utilisees
 
 ### Frontend
@@ -88,10 +108,6 @@ NEXT_PUBLIC_SUPABASE_ANON_KEY=votre_cle_publique
 BACKEND_URL=http://localhost:5000
 
 Les deux serveurs doivent tourner en meme temps.
-
-## Captures d ecran
-
-Les captures d ecran se trouvent dans le dossier screenshots/.
 
 ## Avertissement
 
